@@ -1,0 +1,87 @@
+/* ===== VAMPIRE LUXURY THEME ===== */
+
+.vamp-container{
+  position:relative;
+  max-width:720px;
+  margin:40px auto;
+  padding:25px;
+  background:linear-gradient(180deg,#0b0b0b,#1a0000);
+  color:#e8e6e3;
+  font-family:sans-serif;
+  border:1px solid #5a1a1a;
+  border-radius:12px;
+  box-shadow:0 0 25px rgba(120,0,0,.5);
+}
+
+/* glow */
+.vamp-glow{
+  position:absolute;
+  inset:0;
+  background:radial-gradient(circle at 50% 30%, rgba(139,0,0,.5), transparent 70%);
+  pointer-events:none;
+}
+
+/* header */
+.vamp-header{
+  text-align:center;
+  margin-bottom:15px;
+}
+
+.vamp-title{
+  font-size:26px;
+  color:#b30000;
+  letter-spacing:2px;
+}
+
+.vamp-sub{
+  font-size:13px;
+  color:#c2a78d;
+}
+
+/* main box */
+.vamp-box{
+  background:rgba(40,10,10,.7);
+  padding:15px;
+  border-left:4px solid #8b0000;
+  border-radius:8px;
+  line-height:1.7;
+}
+
+/* quote */
+.vamp-quote{
+  font-size:28px;
+  color:#8b0000;
+}
+
+/* note */
+.vamp-note{
+  margin-top:15px;
+  padding:10px;
+  background:#3b2a1f;
+  color:#e0d3c2;
+  border-radius:6px;
+  font-size:13px;
+}
+
+/* images */
+.vamp-imgs{
+  display:flex;
+  gap:8px;
+  margin-top:15px;
+}
+
+.vamp-img{
+  flex:1;
+  height:90px;
+  background-size:cover;
+  background-position:center;
+  border-radius:6px;
+}
+
+/* footer */
+.vamp-credit{
+  text-align:center;
+  margin-top:15px;
+  font-size:11px;
+  color:#777;
+}
